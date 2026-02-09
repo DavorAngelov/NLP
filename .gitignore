@@ -1,0 +1,18 @@
+# IDE
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/
+
+# Training outputs / models
+results_*/
+models/
+checkpoints/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
